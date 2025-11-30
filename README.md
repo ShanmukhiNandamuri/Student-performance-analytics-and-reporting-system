@@ -1,4 +1,3 @@
-# Student-performance-analytics-and-reporting-system
 # Student Performance & Learning Dashboard
 
 A comprehensive frontend-only student performance tracking and learning management system built with **Vite + React**.
